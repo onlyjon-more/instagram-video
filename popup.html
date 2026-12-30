@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Instagram Video Saver</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header>
+    <h1>Instagram Video Saver</h1>
+    <a href="options.html" target="_blank" class="link">Settings</a>
+  </header>
+
+  <section id="found">
+    <div class="card"><p class="muted">Looking for videos on this page…</p></div>
+  </section>
+
+  <section id="queue-section" hidden>
+    <div class="queue-head">
+      <h2>Downloads</h2>
+      <button id="clear" class="link">Clear finished</button>
+    </div>
+    <ul id="queue"></ul>
+  </section>
+
+  <template id="job-tpl">
+    <li class="job">
+      <div class="job-row"><span class="job-title"></span><button class="link job-btn"></button></div>
+      <div class="bar"><span></span></div>
+      <div class="job-status"></div>
+    </li>
+  </template>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
